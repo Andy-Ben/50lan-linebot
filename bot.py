@@ -421,12 +421,15 @@ def parse_orders(text, user, media_path=None):
             return local_orders
     try:
         raw = ask_llm(text, media_path=media_path) if media_path else ask_llm(text)
+        print("[DEBUG] 原始輸入：", text)
+        print("[DEBUG] Gemini 回傳：", raw)
     except Exception as exc:
         # 保留 cache replay 的 CacheMiss 行為；其他模型／網路錯誤交由 handle 回覆使用者。
         if type(exc).__name__ == "CacheMiss":
             raise
         return []
     data = _extract_json(raw)
+    print("[DEBUG] JSON 解析結果：", data)
     if not data:
         return []
     rows = data.get("orders")

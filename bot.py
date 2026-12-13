@@ -1089,11 +1089,13 @@ def handle(event, state):
         missing = [f for f in ("size", "sugar", "ice") if getattr(order, f) is None]
         if missing:
             _register_pending(state, order, requester, missing)
-            confirmations.append(f"{person}：{QUESTIONS[missing[0]]}")
+            display_person = "你" if person == requester else person
+            confirmations.append(f"{display_person}：{QUESTIONS[missing[0]]}")
             continue
         oid = _register_order(state, order, requester)
         _add_order_id(state, oid)
-        confirmations.append(f"已收到 {person} 的訂單 #{oid}：{_order_text(order)}。")
+        display_person = "你" if person == requester else person
+        confirmations.append(f"已收到 {display_person} 的訂單 #{oid}：{_order_text(order)}。")
 
     kind = "clarify" if any("請問" in x for x in confirmations) else "confirm"
     return state, [_reply(event, requester, "\n".join(confirmations), kind)]

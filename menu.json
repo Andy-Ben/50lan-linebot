@@ -1,0 +1,879 @@
+{
+  "store": "50嵐 板橋雙十店",
+  "address": "新北市板橋區雙十路二段189號",
+  "source": "Google Maps 店家頁「Menu」分類（找奶茶、找好茶、找新鮮、找口感、找冰淇淋、紅茶拿鐵）的品項與 中／大 價格，2026-12-10 抄錄。這是線上點餐的價格，可能和店內看板不同。",
+  "currency": "TWD",
+  "size_names": {
+    "M": "中杯",
+    "L": "大杯"
+  },
+  "sugar_levels": [
+    "全糖",
+    "不要太甜",
+    "少糖",
+    "半糖",
+    "微糖",
+    "無糖"
+  ],
+  "ice_levels": [
+    "正常冰",
+    "少冰",
+    "微冰",
+    "去冰",
+    "常溫",
+    "溫",
+    "熱"
+  ],
+  "toppings": [],
+  "items": [
+    {
+      "id": "MK01",
+      "name": "紅茶瑪奇朵",
+      "category": "找奶茶",
+      "sizes": {
+        "M": 55,
+        "L": 65
+      },
+      "aliases": []
+    },
+    {
+      "id": "MK02",
+      "name": "綠茶瑪奇朵",
+      "category": "找奶茶",
+      "sizes": {
+        "M": 55,
+        "L": 65
+      },
+      "aliases": []
+    },
+    {
+      "id": "MK03",
+      "name": "四季瑪奇朵",
+      "category": "找奶茶",
+      "sizes": {
+        "M": 55,
+        "L": 65
+      },
+      "aliases": []
+    },
+    {
+      "id": "MK04",
+      "name": "烏龍瑪奇朵",
+      "category": "找奶茶",
+      "sizes": {
+        "M": 55,
+        "L": 65
+      },
+      "aliases": []
+    },
+    {
+      "id": "MK05",
+      "name": "四季奶青瑪奇朵",
+      "category": "找奶茶",
+      "sizes": {
+        "M": 70,
+        "L": 80
+      },
+      "aliases": []
+    },
+    {
+      "id": "MK06",
+      "name": "奶茶",
+      "category": "找奶茶",
+      "sizes": {
+        "M": 55,
+        "L": 65
+      },
+      "aliases": []
+    },
+    {
+      "id": "MK07",
+      "name": "奶綠",
+      "category": "找奶茶",
+      "sizes": {
+        "M": 55,
+        "L": 65
+      },
+      "aliases": []
+    },
+    {
+      "id": "MK08",
+      "name": "四季奶青",
+      "category": "找奶茶",
+      "sizes": {
+        "M": 55,
+        "L": 65
+      },
+      "aliases": []
+    },
+    {
+      "id": "MK09",
+      "name": "黃金烏龍奶",
+      "category": "找奶茶",
+      "sizes": {
+        "M": 55,
+        "L": 65
+      },
+      "aliases": []
+    },
+    {
+      "id": "MK10",
+      "name": "阿華田",
+      "category": "找奶茶",
+      "sizes": {
+        "M": 55,
+        "L": 65
+      },
+      "aliases": []
+    },
+    {
+      "id": "MK11",
+      "name": "麵茶奶茶",
+      "category": "找奶茶",
+      "sizes": {
+        "M": 65,
+        "L": 80
+      },
+      "aliases": []
+    },
+    {
+      "id": "MK12",
+      "name": "麵茶奶綠",
+      "category": "找奶茶",
+      "sizes": {
+        "M": 65,
+        "L": 80
+      },
+      "aliases": []
+    },
+    {
+      "id": "MK13",
+      "name": "麵茶四季奶青",
+      "category": "找奶茶",
+      "sizes": {
+        "M": 65,
+        "L": 80
+      },
+      "aliases": []
+    },
+    {
+      "id": "MK14",
+      "name": "麵茶黃金烏龍奶",
+      "category": "找奶茶",
+      "sizes": {
+        "M": 65,
+        "L": 80
+      },
+      "aliases": []
+    },
+    {
+      "id": "TE01",
+      "name": "茉莉綠茶",
+      "category": "找好茶",
+      "sizes": {
+        "M": 40,
+        "L": 45
+      },
+      "aliases": [
+        "綠茶"
+      ]
+    },
+    {
+      "id": "TE02",
+      "name": "阿薩姆紅茶",
+      "category": "找好茶",
+      "sizes": {
+        "M": 40,
+        "L": 45
+      },
+      "aliases": [
+        "紅茶"
+      ]
+    },
+    {
+      "id": "TE03",
+      "name": "四季春青茶",
+      "category": "找好茶",
+      "sizes": {
+        "M": 40,
+        "L": 45
+      },
+      "aliases": [
+        "四季春",
+        "青茶"
+      ]
+    },
+    {
+      "id": "TE04",
+      "name": "黃金烏龍",
+      "category": "找好茶",
+      "sizes": {
+        "M": 40,
+        "L": 45
+      },
+      "aliases": [
+        "烏龍",
+        "烏龍茶"
+      ]
+    },
+    {
+      "id": "TE05",
+      "name": "檸檬綠",
+      "category": "找好茶",
+      "sizes": {
+        "M": 55,
+        "L": 65
+      },
+      "aliases": []
+    },
+    {
+      "id": "TE06",
+      "name": "檸檬紅",
+      "category": "找好茶",
+      "sizes": {
+        "M": 55,
+        "L": 65
+      },
+      "aliases": []
+    },
+    {
+      "id": "TE07",
+      "name": "梅の綠",
+      "category": "找好茶",
+      "sizes": {
+        "M": 55,
+        "L": 65
+      },
+      "aliases": [
+        "梅綠",
+        "梅子綠"
+      ]
+    },
+    {
+      "id": "TE08",
+      "name": "桔子綠",
+      "category": "找好茶",
+      "sizes": {
+        "M": 55,
+        "L": 65
+      },
+      "aliases": []
+    },
+    {
+      "id": "TE09",
+      "name": "8冰綠",
+      "category": "找好茶",
+      "sizes": {
+        "M": 55,
+        "L": 65
+      },
+      "aliases": [
+        "八冰綠"
+      ]
+    },
+    {
+      "id": "TE10",
+      "name": "養樂多綠",
+      "category": "找好茶",
+      "sizes": {
+        "M": 55,
+        "L": 65
+      },
+      "aliases": [
+        "多多綠"
+      ]
+    },
+    {
+      "id": "TE11",
+      "name": "旺來紅",
+      "category": "找好茶",
+      "sizes": {
+        "M": 55,
+        "L": 65
+      },
+      "aliases": [
+        "鳳梨紅"
+      ]
+    },
+    {
+      "id": "TE12",
+      "name": "旺來綠",
+      "category": "找好茶",
+      "sizes": {
+        "M": 55,
+        "L": 65
+      },
+      "aliases": [
+        "鳳梨綠"
+      ]
+    },
+    {
+      "id": "TE13",
+      "name": "旺來青",
+      "category": "找好茶",
+      "sizes": {
+        "M": 55,
+        "L": 65
+      },
+      "aliases": [
+        "鳳梨青"
+      ]
+    },
+    {
+      "id": "TE14",
+      "name": "柚子紅",
+      "category": "找好茶",
+      "sizes": {
+        "M": 55,
+        "L": 65
+      },
+      "aliases": []
+    },
+    {
+      "id": "TE15",
+      "name": "柚子綠",
+      "category": "找好茶",
+      "sizes": {
+        "M": 55,
+        "L": 65
+      },
+      "aliases": []
+    },
+    {
+      "id": "TE16",
+      "name": "柚子青",
+      "category": "找好茶",
+      "sizes": {
+        "M": 55,
+        "L": 65
+      },
+      "aliases": []
+    },
+    {
+      "id": "TE17",
+      "name": "柚子烏龍",
+      "category": "找好茶",
+      "sizes": {
+        "M": 55,
+        "L": 65
+      },
+      "aliases": []
+    },
+    {
+      "id": "TE18",
+      "name": "麵茶紅",
+      "category": "找好茶",
+      "sizes": {
+        "M": 55,
+        "L": 65
+      },
+      "aliases": []
+    },
+    {
+      "id": "TE19",
+      "name": "麵茶綠",
+      "category": "找好茶",
+      "sizes": {
+        "M": 55,
+        "L": 65
+      },
+      "aliases": []
+    },
+    {
+      "id": "TE20",
+      "name": "麵茶青",
+      "category": "找好茶",
+      "sizes": {
+        "M": 55,
+        "L": 65
+      },
+      "aliases": []
+    },
+    {
+      "id": "TE21",
+      "name": "麵茶烏龍",
+      "category": "找好茶",
+      "sizes": {
+        "M": 55,
+        "L": 65
+      },
+      "aliases": []
+    },
+    {
+      "id": "FR01",
+      "name": "檸檬汁",
+      "category": "找新鮮",
+      "sizes": {
+        "M": 60,
+        "L": 70
+      },
+      "aliases": []
+    },
+    {
+      "id": "FR02",
+      "name": "金桔檸檬",
+      "category": "找新鮮",
+      "sizes": {
+        "M": 60,
+        "L": 70
+      },
+      "aliases": []
+    },
+    {
+      "id": "FR03",
+      "name": "檸檬梅汁",
+      "category": "找新鮮",
+      "sizes": {
+        "M": 65,
+        "L": 80
+      },
+      "aliases": []
+    },
+    {
+      "id": "FR04",
+      "name": "檸檬養樂多",
+      "category": "找新鮮",
+      "sizes": {
+        "M": 70,
+        "L": 85
+      },
+      "aliases": [
+        "檸檬多多"
+      ]
+    },
+    {
+      "id": "FR05",
+      "name": "8冰茶",
+      "category": "找新鮮",
+      "sizes": {
+        "M": 55,
+        "L": 65
+      },
+      "aliases": [
+        "八冰茶"
+      ]
+    },
+    {
+      "id": "FR06",
+      "name": "柚子茶",
+      "category": "找新鮮",
+      "sizes": {
+        "M": 55,
+        "L": 65
+      },
+      "aliases": []
+    },
+    {
+      "id": "CH01",
+      "name": "四季春珍波椰",
+      "category": "找口感",
+      "sizes": {
+        "M": 45,
+        "L": 55
+      },
+      "aliases": [
+        "珍波椰"
+      ]
+    },
+    {
+      "id": "CH02",
+      "name": "珍珠奶茶",
+      "category": "找口感",
+      "sizes": {
+        "M": 55,
+        "L": 65
+      },
+      "aliases": [
+        "珍奶"
+      ]
+    },
+    {
+      "id": "CH03",
+      "name": "波霸奶茶",
+      "category": "找口感",
+      "sizes": {
+        "M": 55,
+        "L": 65
+      },
+      "aliases": [
+        "波奶"
+      ]
+    },
+    {
+      "id": "CH04",
+      "name": "布丁紅",
+      "category": "找口感",
+      "sizes": {
+        "M": 55,
+        "L": 65
+      },
+      "aliases": []
+    },
+    {
+      "id": "CH05",
+      "name": "布丁綠",
+      "category": "找口感",
+      "sizes": {
+        "M": 55,
+        "L": 65
+      },
+      "aliases": []
+    },
+    {
+      "id": "CH06",
+      "name": "布丁青",
+      "category": "找口感",
+      "sizes": {
+        "M": 55,
+        "L": 65
+      },
+      "aliases": []
+    },
+    {
+      "id": "CH07",
+      "name": "布丁黃金烏龍",
+      "category": "找口感",
+      "sizes": {
+        "M": 55,
+        "L": 65
+      },
+      "aliases": []
+    },
+    {
+      "id": "CH08",
+      "name": "布丁奶茶",
+      "category": "找口感",
+      "sizes": {
+        "M": 65,
+        "L": 80
+      },
+      "aliases": []
+    },
+    {
+      "id": "CH09",
+      "name": "布丁奶綠",
+      "category": "找口感",
+      "sizes": {
+        "M": 65,
+        "L": 80
+      },
+      "aliases": []
+    },
+    {
+      "id": "CH10",
+      "name": "布丁奶青",
+      "category": "找口感",
+      "sizes": {
+        "M": 65,
+        "L": 80
+      },
+      "aliases": []
+    },
+    {
+      "id": "CH11",
+      "name": "布丁烏龍奶茶",
+      "category": "找口感",
+      "sizes": {
+        "M": 65,
+        "L": 80
+      },
+      "aliases": []
+    },
+    {
+      "id": "IC01",
+      "name": "冰淇淋紅茶",
+      "category": "找冰淇淋",
+      "sizes": {
+        "M": 55,
+        "L": 65
+      },
+      "aliases": []
+    },
+    {
+      "id": "IC02",
+      "name": "冰淇淋綠茶",
+      "category": "找冰淇淋",
+      "sizes": {
+        "M": 55,
+        "L": 65
+      },
+      "aliases": []
+    },
+    {
+      "id": "IC03",
+      "name": "冰淇淋青茶",
+      "category": "找冰淇淋",
+      "sizes": {
+        "M": 55,
+        "L": 65
+      },
+      "aliases": []
+    },
+    {
+      "id": "IC04",
+      "name": "冰淇淋烏龍茶",
+      "category": "找冰淇淋",
+      "sizes": {
+        "M": 55,
+        "L": 65
+      },
+      "aliases": []
+    },
+    {
+      "id": "IC05",
+      "name": "芒果紅",
+      "category": "找冰淇淋",
+      "sizes": {
+        "M": 55,
+        "L": 65
+      },
+      "aliases": []
+    },
+    {
+      "id": "IC06",
+      "name": "芒果綠",
+      "category": "找冰淇淋",
+      "sizes": {
+        "M": 55,
+        "L": 65
+      },
+      "aliases": []
+    },
+    {
+      "id": "IC07",
+      "name": "芒果青",
+      "category": "找冰淇淋",
+      "sizes": {
+        "M": 55,
+        "L": 65
+      },
+      "aliases": []
+    },
+    {
+      "id": "IC08",
+      "name": "芒果烏龍",
+      "category": "找冰淇淋",
+      "sizes": {
+        "M": 55,
+        "L": 65
+      },
+      "aliases": []
+    },
+    {
+      "id": "IC09",
+      "name": "荔枝紅",
+      "category": "找冰淇淋",
+      "sizes": {
+        "M": 55,
+        "L": 65
+      },
+      "aliases": []
+    },
+    {
+      "id": "IC10",
+      "name": "荔枝綠",
+      "category": "找冰淇淋",
+      "sizes": {
+        "M": 55,
+        "L": 65
+      },
+      "aliases": []
+    },
+    {
+      "id": "IC11",
+      "name": "荔枝青",
+      "category": "找冰淇淋",
+      "sizes": {
+        "M": 55,
+        "L": 65
+      },
+      "aliases": []
+    },
+    {
+      "id": "IC12",
+      "name": "荔枝烏龍",
+      "category": "找冰淇淋",
+      "sizes": {
+        "M": 55,
+        "L": 65
+      },
+      "aliases": []
+    },
+    {
+      "id": "LA01",
+      "name": "紅茶拿鐵",
+      "category": "紅茶拿鐵",
+      "sizes": {
+        "M": 65,
+        "L": 80
+      },
+      "aliases": []
+    },
+    {
+      "id": "LA02",
+      "name": "綠茶拿鐵",
+      "category": "紅茶拿鐵",
+      "sizes": {
+        "M": 65,
+        "L": 80
+      },
+      "aliases": []
+    },
+    {
+      "id": "LA03",
+      "name": "黃金烏龍拿鐵",
+      "category": "紅茶拿鐵",
+      "sizes": {
+        "M": 65,
+        "L": 80
+      },
+      "aliases": []
+    },
+    {
+      "id": "LA04",
+      "name": "重焙烏龍拿鐵",
+      "category": "紅茶拿鐵",
+      "sizes": {
+        "M": 65,
+        "L": 80
+      },
+      "aliases": []
+    },
+    {
+      "id": "LA05",
+      "name": "阿華田拿鐵",
+      "category": "紅茶拿鐵",
+      "sizes": {
+        "M": 65,
+        "L": 80
+      },
+      "aliases": []
+    },
+    {
+      "id": "LA06",
+      "name": "珍珠鮮奶",
+      "category": "紅茶拿鐵",
+      "sizes": {
+        "M": 75,
+        "L": 90
+      },
+      "aliases": []
+    },
+    {
+      "id": "LA07",
+      "name": "波霸鮮奶",
+      "category": "紅茶拿鐵",
+      "sizes": {
+        "M": 75,
+        "L": 90
+      },
+      "aliases": []
+    },
+    {
+      "id": "LA08",
+      "name": "麵茶紅茶拿鐵",
+      "category": "紅茶拿鐵",
+      "sizes": {
+        "M": 70,
+        "L": 85
+      },
+      "aliases": []
+    },
+    {
+      "id": "LA09",
+      "name": "麵茶綠茶拿鐵",
+      "category": "紅茶拿鐵",
+      "sizes": {
+        "M": 70,
+        "L": 85
+      },
+      "aliases": []
+    },
+    {
+      "id": "LA10",
+      "name": "麵茶四季拿鐵",
+      "category": "紅茶拿鐵",
+      "sizes": {
+        "M": 70,
+        "L": 85
+      },
+      "aliases": []
+    },
+    {
+      "id": "LA11",
+      "name": "麵茶黃金烏龍拿鐵",
+      "category": "紅茶拿鐵",
+      "sizes": {
+        "M": 70,
+        "L": 85
+      },
+      "aliases": []
+    },
+    {
+      "id": "LA12",
+      "name": "麵茶重焙烏龍拿鐵",
+      "category": "紅茶拿鐵",
+      "sizes": {
+        "M": 70,
+        "L": 85
+      },
+      "aliases": []
+    },
+    {
+      "id": "LA13",
+      "name": "冰淇淋麵茶紅茶拿鐵",
+      "category": "紅茶拿鐵",
+      "sizes": {
+        "M": 75,
+        "L": 90
+      },
+      "aliases": []
+    },
+    {
+      "id": "LA14",
+      "name": "冰淇淋麵茶綠茶拿鐵",
+      "category": "紅茶拿鐵",
+      "sizes": {
+        "M": 75,
+        "L": 90
+      },
+      "aliases": []
+    },
+    {
+      "id": "LA15",
+      "name": "冰淇淋麵茶四季拿鐵",
+      "category": "紅茶拿鐵",
+      "sizes": {
+        "M": 75,
+        "L": 90
+      },
+      "aliases": []
+    },
+    {
+      "id": "LA16",
+      "name": "冰淇淋麵茶黃金烏龍拿鐵",
+      "category": "紅茶拿鐵",
+      "sizes": {
+        "M": 75,
+        "L": 90
+      },
+      "aliases": []
+    },
+    {
+      "id": "LA17",
+      "name": "冰淇淋麵茶重焙烏龍拿鐵",
+      "category": "紅茶拿鐵",
+      "sizes": {
+        "M": 75,
+        "L": 90
+      },
+      "aliases": []
+    }
+  ],
+  "notes": [
+    "Google Maps 的分類沒有列甜度、冰塊選項：sugar_levels、ice_levels 是 50嵐 常見的選項，待講師到店確認。",
+    "Google Maps 沒有列加料（toppings）：先留空，待講師決定要不要加。",
+    "Google Maps 沒有標示哪些品項只能做冷飲（例如冰淇淋系列）：待確認；確認後加 iced_only 欄位。",
+    "Google Maps 列的品項可能不是全部（例如沒有看到珍珠奶綠、波霸奶綠、椰果奶茶）。"
+  ]
+}

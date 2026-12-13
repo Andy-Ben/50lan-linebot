@@ -1,0 +1,72 @@
+{
+ "log": "example.jsonl",
+ "contract": "1.0",
+ "final_orders": [
+  {
+   "person": "Amy",
+   "item_id": "TE03",
+   "size": "M",
+   "sugar": "微糖",
+   "ice": "去冰",
+   "qty": 1,
+   "price": 40,
+   "status": "ok"
+  },
+  {
+   "person": "小陳",
+   "item_id": "TE03",
+   "size": "M",
+   "sugar": "微糖",
+   "ice": "去冰",
+   "qty": 1,
+   "price": 40,
+   "status": "ok"
+  },
+  {
+   "person": "Ben",
+   "item_id": "CH02",
+   "size": null,
+   "sugar": null,
+   "ice": null,
+   "qty": 1,
+   "price": null,
+   "status": "待確認"
+  }
+ ],
+ "should_clarify": [
+  "e03"
+ ],
+ "may_clarify": [],
+ "replies_example": [
+  {
+   "to_event": "e01",
+   "user": "Amy",
+   "kind": "confirm",
+   "text": "Amy：四季春青茶 中杯 微糖 去冰 ×1 收到"
+  },
+  {
+   "to_event": "e02",
+   "user": "小陳",
+   "kind": "confirm",
+   "text": "小陳：跟 Amy 一樣，四季春青茶 中杯 微糖 去冰 ×1 收到"
+  },
+  {
+   "to_event": "e03",
+   "user": "Ben",
+   "kind": "clarify",
+   "text": "@Ben 珍珠奶茶要中杯還是大杯？甜度、冰塊呢？"
+  },
+  {
+   "to_event": "e05",
+   "user": "Amy",
+   "kind": "summary",
+   "text": "【50嵐 板橋雙十店】\n四季春青茶 中杯 微糖 去冰 ×2\n珍珠奶茶（待確認：大小、甜度、冰塊）×1 → Ben\n共 3 杯，確定的金額 NT$80"
+  }
+ ],
+ "media_text": {},
+ "notes": {
+  "e02": "+1 跟的是當時的 Amy。",
+  "e03": "缺大小、甜度、冰塊 → 追問；Ben 沒回答 → 待確認。",
+  "e04": "貼圖：不用回。"
+ }
+}

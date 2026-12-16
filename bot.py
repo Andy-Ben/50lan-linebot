@@ -948,13 +948,22 @@ def handle(event, state):
         return state, replies
     state["processed_events"].add(event_id)
 
+    text = (getattr(event, "text", None) or "").strip()
+
+    # 結單後由管理者明確開始新一輪；保留事件去重資訊以免 LINE 重送指令。
+    if text == "/開單" and state["closed"]:
+        processed_events = state["processed_events"]
+        state.clear()
+        state.update(new_state())
+        state["processed_events"] = processed_events
+        return state, [_reply(event, requester, "已開啟新一輪訂單，請開始點餐。", "confirm")]
+
     if state["closed"]:
         return state, [_reply(event, requester, "本次訂單已經結單，不再接受新增或修改。", "other")]
 
     if event.type not in ("text", "audio", "image"):
         return state, replies
 
-    text = (getattr(event, "text", None) or "").strip()
     media_path = getattr(event, "file", None) if event.type in ("audio", "image") else None
     if not text and not media_path:
         return state, replies
